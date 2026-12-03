@@ -5,4 +5,4 @@ The institute ("Shikhar Science Academy") and all data are fictional samples.
 
 **Live demo:** https://sushilambekar.github.io/coaching-institute-demo/
 
-Built by Sushil Ambekar, Java Full Stack Developer, Pune.
+Built by Sushil Ambekar, Java Full Stack Developer.
